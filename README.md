@@ -1,39 +1,44 @@
-# AI-Resume-Job-Matcher
-AI-powered resume and job description matching using Python and NLP
-# AI-Powered Resume & Job Description Matcher
+# AI Resume Intelligence System
 
-## Project Overview
-An NLP-based application that analyses resumes against job descriptions to identify matching skills, missing skills and text similarity.
+An AI-powered Resume and Job Description Matcher that analyzes resumes and identifies how well a candidate's skills match a job description.
 
 ## Features
-- Resume and job description comparison
-- Text similarity score
-- Technical skill extraction
-- Matching skills identification
-- Missing skills identification
-- Interactive web application
+
+- Upload resumes in PDF format.
+- Compare resumes with job descriptions.
+- Calculate a resume-job similarity score.
+- Identify matching skills.
+- Highlight missing skills.
+- Recommend skills to improve.
+- Interactive dashboard with visual skill analysis.
 
 ## Technologies Used
+
 - Python
-- Natural Language Processing (NLP)
-- TF-IDF
-- Cosine Similarity
-- Scikit-learn
-- Gradio
 - Google Colab
+- Gradio
+- Scikit-learn
+- TF-IDF Vectorization
+- Cosine Similarity
+- PyPDF
 
-## How to Run
-1. Open the notebook in Google Colab.
-2. Install the required libraries.
-3. Run the notebook cells.
-4. Enter resume text and job description.
-5. View the analysis results.
+## How It Works
 
-## Future Enhancements
-- PDF resume upload
-- Advanced NLP models
-- AI-powered skill recommendations
-- Improved resume analysis
+1. Upload your resume in PDF format.
+2. Paste the job description.
+3. Click the Analyze button.
+4. View the resume match score.
+5. Explore matched skills, missing skills, and recommended learning areas.
+
+## Project Purpose
+
+This project helps job seekers understand how their resumes align with job descriptions and identify skills they can improve.
 
 ## Developer
-B.E. Electronics and Communication Engineering Student
+
+**Elakiya**  
+Final-Year B.E. Electronics and Communication Engineering Student
+
+## Project Status
+
+Version 2.0 – Interactive Resume Analysis Dashboard
